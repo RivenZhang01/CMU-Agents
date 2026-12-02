@@ -1,0 +1,34 @@
+{
+  "imported_on": "2026-12-02",
+  "method": "git subtree add --squash",
+  "assignments": [
+    {
+      "path": "assignment-1",
+      "url": "https://github.com/cmu-agents/assignment-1.git",
+      "branch": "main",
+      "commit": "67498d87e36f7b45a2a4ce82d65d1139fb6a51c0",
+      "tree": "995aeb474ab170a48ce3b2fcd0150f4ad2b7f4c3"
+    },
+    {
+      "path": "assignment-2",
+      "url": "https://github.com/cmu-agents/assignment-2.git",
+      "branch": "main",
+      "commit": "f609e76d2efd302b4b8babee06c5592899010b8b",
+      "tree": "26ea78704722288ee03f285c12087273b6684e35"
+    },
+    {
+      "path": "assignment-3",
+      "url": "https://github.com/cmu-agents/assignment-3.git",
+      "branch": "main",
+      "commit": "88d1b1fa2aea58938d6d251847ce5559c4ac6558",
+      "tree": "76e2197e52ef050f12bda688d13a2db36aabaeb8"
+    }
+  ],
+  "submodules": [
+    {
+      "path": "assignment-1/chess_app",
+      "url": "https://github.com/cmu-agents/chess-app.git",
+      "commit": "4aaabca1194ef5f175ccae4fecf902bc71cc303b"
+    }
+  ]
+}
